@@ -1,0 +1,8 @@
+{
+  "name": "HoloWheel 3D",
+  "description": "A futuristic 3D photo carousel controlled by hand gestures using MediaPipe and populated by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
